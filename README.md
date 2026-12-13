@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Rolaro1/best-roguelike-deckbuilder-20261213/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Rolaro1/best-roguelike-deckbuilder-20261213/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
 # Paperwake · The Folded Sea
 
 Carry the last letter across six stops in a paper boat. King Carbon guards the final crossing.
